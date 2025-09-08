@@ -13,7 +13,7 @@ class Commitgen < Formula
   on_macos do
     if Hardware::CPU.intel?
       url "https://github.com/joaquinalmora/commitgen/releases/download/v0.1.0/commitgen_Darwin_x86_64.tar.gz"
-      sha256 "f2859011c5dd747c9391d4eb0e921d5254e5aeb15b19e6e8a07b674c53cadf7f"
+      sha256 "a13feee53239db01ccc3f7127f20e0e84a97a902af4deb0554a4128d7e2abb09"
 
       def install
         bin.install "commitgen"
@@ -21,7 +21,7 @@ class Commitgen < Formula
     end
     if Hardware::CPU.arm?
       url "https://github.com/joaquinalmora/commitgen/releases/download/v0.1.0/commitgen_Darwin_arm64.tar.gz"
-      sha256 "16b78b53ab5ee480b99a33b473ff36af299394d33854c5d3e3118377ac83c3f8"
+      sha256 "fdae795c9d2e22bf17a7e57430e3f91f4b2e8bca26dbfdb7a64716d1f00ff87b"
 
       def install
         bin.install "commitgen"
@@ -32,14 +32,14 @@ class Commitgen < Formula
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
       url "https://github.com/joaquinalmora/commitgen/releases/download/v0.1.0/commitgen_Linux_x86_64.tar.gz"
-      sha256 "c47f26018092681edba88ca1e065d981da4f01d168c1cf19a9f3751f2f1e389f"
+      sha256 "7b6545db56c4b4d69e32c3181e3ccfe827cf1e5d826ab1f562442a6e2ae87a12"
       def install
         bin.install "commitgen"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
       url "https://github.com/joaquinalmora/commitgen/releases/download/v0.1.0/commitgen_Linux_arm64.tar.gz"
-      sha256 "2601502e46e014784f46c08a3ba6cba29fd7c6c124ac5da7ff1bb9d567c22ab7"
+      sha256 "89da62502dee89101b0252eaa89ed17033bc0eb712e55b628ea2eddea572cfc3"
       def install
         bin.install "commitgen"
       end
